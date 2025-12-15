@@ -1,0 +1,78 @@
+/* ===== ESTILO GENERAL ===== */
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #ffffff;
+}
+
+/* ===== TÍTULO ===== */
+h1 {
+    margin: 30px 0 20px;
+    font-size: 2.4rem;
+    letter-spacing: 1px;
+    text-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+}
+
+/* ===== IMAGEN PRINCIPAL ===== */
+#imagenPrincipal {
+    width: 420px;
+    height: 260px;
+    border-radius: 16px;
+    border: 5px solid rgba(255, 255, 255, 0.4);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.5);
+    margin-bottom: 30px;
+    object-fit: cover;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+#imagenPrincipal:hover {
+    transform: scale(1.03);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6);
+}
+
+/* ===== GALERÍA ===== */
+.galeria {
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+    padding-bottom: 40px;
+}
+
+/* ===== MINIATURAS ===== */
+.galeria img {
+    width: 110px;
+    height: 75px;
+    border-radius: 12px;
+    cursor: pointer;
+    border: 3px solid transparent;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.4);
+    transition: 
+        transform 0.3s ease,
+        border-color 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+/* Hover con mouse */
+.galeria img:hover {
+    transform: translateY(-6px) scale(1.12);
+    border-color: #00d4ff;
+    box-shadow: 0 12px 25px rgba(0, 212, 255, 0.6);
+}
+
+/* Accesibilidad: foco con teclado */
+.galeria img:focus {
+    outline: none;
+    border-color: #ffdd57;
+    box-shadow: 0 0 0 4px rgba(255, 221, 87, 0.5);
+}
+
+/* Imagen activa */
+.activa {
+    border-color: #00ff9d;
+    box-shadow: 0 0 20px rgba(0, 255, 157, 0.8);
+}
